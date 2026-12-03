@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hannie ♡ My Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Quicksand',sans-serif;scroll-behavior:smooth}
+  body{background:#FFF6F8;color:#3A2A35}
+  /* NAV */
+  nav{background:#5B2A86;padding:16px 15px;display:flex;justify-content:center;gap:22px;position:sticky;top:0;z-index:20}
+  nav a{color:white;text-decoration:none;font-weight:700;font-size:14px}
+  nav a:hover{color:#FFD1DC}
+  .dropdown{position:relative}
+  .dropdown-content{display:none;position:absolute;background:white;min-width:170px;border-radius:14px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.15);top:26px;left:-20px}
+  .dropdown-content a{color:#3A2A35;display:block;padding:12px 15px}
+  .dropdown-content a:hover{background:#FFE3EC}
+  .dropdown:hover .dropdown-content{display:block}
+
+  /* HERO */
+  .hero{background:linear-gradient(180deg,#A8D8FF,#FFD1DC);text-align:center;padding:65px 20px 50px}
+  .pill{background:white;padding:8px 18px;border-radius:30px;font-size:13px;font-weight:700;box-shadow:0 5px 15px rgba(0,0,0,.08)}
+  .hero h1{font-size:44px;line-height:1.05;margin:20px 0}
+  .hero h1 i{font-family:'Playfair Display',serif;color:#5B2A86}
+  .hero p{max-width:600px;margin:auto;color:#6B4A5E;line-height:1.7}
+  .profile{width:160px;height:160px;object-fit:cover;border-radius:50%;border:5px solid white;box-shadow:0 10px 25px rgba(0,0,0,.15);margin-top:25px}
+  .btn{margin-top:22px;background:#3A2A35;color:white;border:none;padding:13px 28px;border-radius:30px;font-weight:800;cursor:pointer}
+
+  .container{max-width:850px;margin:auto;padding:25px 20px}
+  .card{background:white;padding:32px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.06);margin-bottom:28px;text-align:center}
+  .card h2{font-size:27px;color:#5B2A86;margin-bottom:12px}
+  .card p{line-height:1.75;color:#6B4A5E}
+  .badge{display:inline-block;background:#FFE3EC;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:700;margin:5px}
+  
+  /* GALLERY */
+  .gallery{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  .gallery img{width:140px;height:170px;object-fit:cover;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.1)}
+
+  /* VIDEO */
+  .video-box{background:#C7FFCF;padding:25px;border-radius:28px;text-align:center}
+  video{width:100%;max-width:500px;border-radius:18px;margin-top:15px;background:black}
+
+  /* MESSAGE */
+  .message{background:linear-gradient(135deg,#FFD1DC,#D8C6FF);padding:35px;border-radius:28px;line-height:1.85;text-align:center}
+
+  /* PROJECTS */
+  .project-list{list-style:none;margin-top:15px}
+  .project-list li{background:#F8F0FF;padding:13px 15px;border-radius:15px;margin:8px 0;font-weight:600}
+
+  /* CONTACT */
+  .contact{background:#5B2A86;color:white;padding:40px 20px;border-radius:28px;text-align:center}
+  .contact a{color:#FFD1DC;text-decoration:none}
+  footer{text-align:center;padding:25px;color:#9A7F8F;font-size:13px}
+  @media(max-width:600px){.hero h1{font-size:34px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="about me.html">About</a>
+  <div class="dropdown"><a href="#gallery">Gallery ▾</a>
+    <div class="dropdown-content">
+      <a href="#gallery">My Gallery</a>
+      <a href="Bai hannie.jpg">My Photos</a>
+      <a href="hannie.mp4">My Videos</a>
+      
+    </div>
+  </div>
+  <a href="my personal information.html">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <span class="pill">✨ this is me!! ✨</span>
+  <br>
+  <!-- PALITAN MO yung my-picture.jpg ng picture mo -->
+  <img src="me.jpg" alt="My Picture" class="profile">
+  <h1>WELCOME TO<br><i>My Personal</i><br>WEBSITE</h1>
+  <p>Hi! I'm Sittie Bai Hannie Sapaluden. This is my little corner on the internet — where you can know me, my life, my friends, and my dreams.</p>
+  <button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Get to know me ♡</button>
+</section>
+
+<div class="container">
+
+  <!-- ABOUT ME -->
+  <div class="card" id="about">
+    <h2>About Me ♡</h2>
+    <p><b>Hello!! I am Hannie</b><br>I'm Grade 10</p>
+    <div style="margin-top:15px">
+      <h1 style="margin-top:18px">My favorite activity to do is;</h1>
+      <span class="badge">🏸 Badminton</span>
+      <span class="badge">🎬 Horror Movies</span>
+      <span class="badge">🧹 Household Chores</span>
+    </div>
+    
+    <p style="margin-top:10px"><b>✈️ Soon to be a Flight Attendant in my family.</b></p>
+    <p style="margin-top:12px;font-style:italic;color:#5B2A86"><b>My motto in life is: "Soft heart, strong mind, unbothered soul" ^^</b></p>
+  </div>
+
+  <!-- GALLERY -->
+  <div class="card" id="gallery">
+    <h2>My Gallery ♡</h2>
+    <p><b>They are my Best Friends!!</b><br>Not just Best Friends but my real one's.<br>They're always there for me whenever I need them. And I'm so grateful to have them. I really love them :)</p>
+    <div class="gallery">
+      <!-- PALITAN MO ng photos ng friends mo -->
+      <img src="kctot.jpg">
+      <img src="my boy bestfriends.jpg">
+      <img src=" my delilah.jpg">
+    </div>
+  </div>
+
+  <!-- MY PHOTOS -->
+  <div class="card" id="photos">
+    <h2>My Family ♡</h2>
+    <p>Here's one of my favorite pictures.</p>
+    <div class="gallery">
+      <img src="Family.jpg" style="width:200px;height:250px">
+    </div>
+  </div>
+
+  <!-- MY VIDEOS -->
+  <div class="video-box" id="videos">
+    <h2 style="color:#2E7D32">My Videos ♡</h2>
+    <p>Watch one of my TikTok videos.</p>
+    <video controls src="hannie.mp4"></video>
+  </div>
+  <div class="video-box" id="videos">
+    <h2 style="color:#2E7D32">My Videos ♡</h2>
+    <p>Listen and Enjoy his song with me.</p>
+    <video controls src="nathan.mp4"></video>
+    <p>This song was made by Nathan. He's my boy bestfriend:)<br>
+      You can contact him to request a song, i will put his socmed
+    </p>
+  </div>
+  
+  
+
+  
+  
+
+  <!-- MESSAGE -->
+  <div class="message" style="margin-top:28px">
+    <h2>My Message ♡</h2>
+    <p style="margin-top:15px;color:#3A2A35">
+    If no one told you that you're doing better than you think — I'm here to remind you that. Some of our posts in social media are very happy, but we're all crying at night after faking our smile in front of many people. We're all carrying problems that we never told anyone.<br><br>
+    Some of us are tired — not just physically, but mentally and emotionally. And we are still doing our best. Just always remember that I'm so proud of you for trying to survive every challenge that you faced alone everyday. I'm proud of you for staying kind in this world that is full of unfairness. I'm also proud of you for still chasing your dreams, even when life made it hard to. Don't give up easily because, your story is not over yet. Your best chapter in life might be the one you haven't lived yet. If you're struggling right now, you're not alone. We are all tired of trying and making some bad decisions and that's okay because we are all human. No one is perfect. Just breathe, rest if you need and take some time for yourself. But, don't quit. You matter than you know :)
+    </p>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="card" id="projects" style="margin-top:28px">
+    <h2>My Projects ♡</h2>
+    <p>Here's my school activities and projects in TLE subject.</p>
+    <h3 style="margin-top:20px">My Activities</h3>
+    <ul class="project-list">
+      <li>Activity #1 - HTML</li>
+      <li>Activity #2</li>
+      <li>Activity #3</li>
+      <li>Activity #4 - MS Word Activity</li>
+      <li>Activity #5</li>
+      <li>Activity #6 - Three Types of CSS Styling</li>
+      <li>Activity #7</li>
+      <li>Activity #8</li>
+    </ul>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact" id="contact">
+    <h2 style="font-size:30px">Contact Me ♡</h2>
+    <p style="margin-top:15px;line-height:1.8">
+      Email: hanniebaihanniesapaludin@gmail<br>
+      Facebook: Bai Hannie<br>
+     To Request a song, contact this: Nathan Villegas
+    </p>
+    <h2 style="margin-top:25px;line-height:1.3">THANK YOUUU<br>FOR KNOWING ME!!</h2>
+    <p style="margin-top:12px;font-size:13px;opacity:.8">Made with love by Hannie ♡ © 2026</p>
+  </div>
+
+</div>
+
+<footer>Hannie ♡ My Personal Website • Soft heart, strong mind, unbothered soul</footer>
+
+</body>
+</html>
